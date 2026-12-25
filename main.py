@@ -6,8 +6,8 @@ STRIKERS = ["my alarm", "my bus", "my left shoe"]
 def excuse() -> str:
     who = ", ".join(STRIKERS[:-1]) + f", and {STRIKERS[-1]}"
     return (
-        f"I'm late because {who} unionized at dawn "
-        "and are picketing for weekends and a living wage."
+        f"I'm late because {who} unionized at dawn, "
+        "picketing for weekends while my coffee mediates negotiations."
     )
 
 
